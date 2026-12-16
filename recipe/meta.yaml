@@ -3,7 +3,7 @@
 
 package:
   name: r-sheetreader
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 74770fa1d699a01650d57ab005d7a15e9c4961bd82c282bba948534aa07f2c2d
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
